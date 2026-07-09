@@ -1,0 +1,15 @@
+# Binary outputs
+bin/
+
+# Runtime database directories
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Go environment overrides
+go.sum
+*.test
+*.prof

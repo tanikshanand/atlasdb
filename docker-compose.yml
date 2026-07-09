@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  node1:
+    build: .
+    ports:
+      - "8080:8080"
+      - "9091:9091"
+    volumes:
+      - ./data/node1:/app/data/node1
+      - ./configs/docker_node1.yaml:/app/configs/docker_node1.yaml
+    command: ["start", "--config", "/app/configs/docker_node1.yaml"]
+
+  node2:
+    build: .
+    ports:
+      - "8081:8080"
+      - "9092:9092"
+    volumes:
+      - ./data/node2:/app/data/node2
+      - ./configs/docker_node2.yaml:/app/configs/docker_node2.yaml
+    command: ["start", "--config", "/app/configs/docker_node2.yaml"]
+
+  node3:
+    build: .
+    ports:
+      - "8082:8080"
+      - "9093:9093"
+    volumes:
+      - ./data/node3:/app/data/node3
+      - ./configs/docker_node3.yaml:/app/configs/docker_node3.yaml
+    command: ["start", "--config", "/app/configs/docker_node3.yaml"]

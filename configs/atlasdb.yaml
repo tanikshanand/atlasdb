@@ -1,0 +1,22 @@
+# AtlasDB Configurations
+server:
+  port: 8080
+  max_connections: 100
+  query_timeout_ms: 5000
+
+storage:
+  database_dir: "./data"
+  page_size: 4096
+  buffer_pool_size: 64
+
+logging:
+  level: "INFO"
+  format: "text"
+
+cluster:
+  enabled: false
+  node_id: "node-1"
+  address: "localhost:9091"
+  bootstrap_nodes: "localhost:9091"
+  replication_factor: 3
+  heartbeat_interval_ms: 1000
