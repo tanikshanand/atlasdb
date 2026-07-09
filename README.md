@@ -203,7 +203,7 @@ stateDiagram-v2
 ### Cluster Membership Ring
 ```mermaid
 graph LR
-    subgraph Hash Ring (Virtual Nodes)
+    subgraph "Hash Ring (Virtual Nodes)"
         V1[Node 1 - Hash 0x1A2B] --> V2[Node 2 - Hash 0x5C6D]
         V2 --> V3[Node 3 - Hash 0x9E0F]
         V3 --> V1
